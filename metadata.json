@@ -1,0 +1,6 @@
+{
+  "name": "MedVisión",
+  "description": "An AI-powered application for analyzing medical scans and images using Genkit and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
